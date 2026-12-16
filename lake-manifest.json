@@ -1,11 +1,11 @@
-{"version": "1.2.0",
+{"version": "1.3.0",
  "packagesDir": ".lake/packages",
  "packages":
  [{"url": "https://github.com/kim-em/lean-zip-common",
    "type": "git",
    "subDir": null,
    "scope": "",
-   "rev": "4425bab1f9522307d77e8d485bc536149ba31c36",
+   "rev": "d52d880df5933416bc495a775d38ad17d8fcea86",
    "name": "zipCommon",
    "manifestFile": "lake-manifest.json",
    "inputRev": "main",
